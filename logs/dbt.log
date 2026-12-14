@@ -87,3 +87,63 @@ Happy modeling!
 [0m01:23:03.837414 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0898F1400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0AB39C230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D08F237170>]}
 [0m01:23:03.837414 [debug] [MainThread]: Flushing usage events
 [0m01:23:05.200504 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:20:21.342139 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B1D1D15E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B1D700A0F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B1D539B5C0>]}
+
+
+============================== 00:20:21.349275 | f2e3089d-6823-4ee4-b937-da22dbad4cf1 ==============================
+[0m00:20:21.349275 [info ] [MainThread]: Running with dbt=1.12.6
+[0m00:20:21.350284 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kkram\\AnshLambaYoutube-main\\banking_dbt_project', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt compile --select fct_transactions', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m00:20:21.351309 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\kkram\AnshLambaYoutube-main\banking_dbt_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:20:21.352448 [debug] [MainThread]: Command `dbt compile` failed at 00:20:21.352448 after 0.29 seconds
+[0m00:20:21.353448 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B1D53C0E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B1D70A7F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B1D70A7F20>]}
+[0m00:20:21.353448 [debug] [MainThread]: Flushing usage events
+[0m00:20:22.709592 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:41:19.220358 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECB759CCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECB51C73B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECB759C7A0>]}
+
+
+============================== 18:41:19.232360 | ee13cea0-5cf7-4137-b8f3-39c72f64c05d ==============================
+[0m18:41:19.232360 [info ] [MainThread]: Running with dbt=1.12.6
+[0m18:41:19.233377 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kkram\\AnshLambaYoutube-main\\banking_dbt_project', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m18:41:19.234382 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\kkram\AnshLambaYoutube-main\banking_dbt_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:41:19.236379 [debug] [MainThread]: Command `dbt run` failed at 18:41:19.236379 after 0.65 seconds
+[0m18:41:19.237378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECB51C73B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECB33F3FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECB59C2420>]}
+[0m18:41:19.238371 [debug] [MainThread]: Flushing usage events
+[0m18:41:21.408567 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:50:01.447818 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA88D41970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA886CAC30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA8660B050>]}
+
+
+============================== 18:50:01.459244 | 7f8d36cb-d529-4462-930a-c0335df684db ==============================
+[0m18:50:01.459244 [info ] [MainThread]: Running with dbt=1.12.6
+[0m18:50:01.460216 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kkram\\AnshLambaYoutube-main\\banking_dbt_project', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m18:50:01.462219 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\kkram\AnshLambaYoutube-main\banking_dbt_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:50:01.465255 [debug] [MainThread]: Command `dbt run` failed at 18:50:01.464255 after 0.42 seconds
+[0m18:50:01.466318 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA8A54D8B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA8660AD80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA8660B050>]}
+[0m18:50:01.467351 [debug] [MainThread]: Flushing usage events
+[0m18:50:03.650219 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:51:07.484094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F50A5E6C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F50A5EC00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F50A5F560>]}
+
+
+============================== 18:51:07.496464 | 5ac093f4-343b-450b-b55d-2402b5d6689b ==============================
+[0m18:51:07.496464 [info ] [MainThread]: Running with dbt=1.12.6
+[0m18:51:07.498468 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kkram\\AnshLambaYoutube-main\\banking_dbt_project', 'invocation_command': 'dbt test', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m18:51:07.499467 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\kkram\AnshLambaYoutube-main\banking_dbt_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:51:07.501679 [debug] [MainThread]: Command `dbt test` failed at 18:51:07.500464 after 0.39 seconds
+[0m18:51:07.501679 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F50873BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F508709E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024F50873C50>]}
+[0m18:51:07.502727 [debug] [MainThread]: Flushing usage events
+[0m18:51:09.347722 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -6,7 +6,7 @@ banking_dbt:
       http_path: /sql/1.0/warehouses/0aa644c795cc95a0
       schema: default
       threads: 1
-      token: 
+      token: dapi535eab7d0ee8682d2a0a633df5ac0abb
       type: databricks
   target: dev
 dbt_first_tutorial_core:
@@ -17,7 +17,7 @@ dbt_first_tutorial_core:
       http_path: /sql/1.0/warehouses/0aa644c795cc95a0
       schema: default
       threads: 1
-      token: 
+      token: dapibba3229bac1e31a2ad00bb2559ffcbcc
       type: databricks
   target: dev
 dbt_folder:
@@ -28,6 +28,6 @@ dbt_folder:
       http_path: /sql/1.0/warehouses/0aa644c795cc95a0
       schema: source
       threads: 1
-      token: 
+      token: dapi4ae91b22bebad5e3e85ac27db7f31003dapi4ae91b22bebad5e3e85ac27db7f31003
       type: databricks
   target: dev

@@ -1,26 +1,87 @@
 version: 2
 
 models:
-    - name : fct_transactions
-      description: "Banking transaction fact table with one table with one row"
+    - name : dim_customers
+      description: "Customer dimension containing historical SCD Type 2 versions."  
       columns:
-        - name : transaction_id
-          description: "unique identifier for each transaction"
+        - name: customer_key
+          description: "Unique surrogate key for each customer version."
           data_tests:
             - not_null
             - unique
-        - name : account_id
+        - name: customer_id
+          description: "Stable business identifier for the customer."
+          data_tests:
+            - not_null
+        - name: effective_from
+          description: "Date when this customer version became effective."
+          data_tests:
+            - not_null
+
+        - name: is_current
+          description: "Indicates whether this is the current customer version."
+          data_tests:
+            - not_null
+
+
+    - name: metricflow_time_spine
+      description: Daily calendar table for MetricFlow.
+      time_spine:
+        standard_granularity_column: date_day
+      columns:
+      - name: date_day
+        description: Calendar date.
+        granularity: day
+    - name : fct_transactions
+      description: "Banking transaction fact table with one table with one row"
+      semantic_model:
+        enabled: true
+        name: transactions
+      agg_time_dimension: transaction_date
+      columns:
+        - name : customer_key
+          entity:
+            type: foreign
+            name: customer
           data_tests:
             - not_null
             - relationships :
                 arguments:
-                    to : ref('stg_accounts') 
-                    field : account_id
-        - name : customer_id
+                  to : ref('dim_customers')
+                  field: customer_key
+        - name : account_key
+          entity:
+            type: foreign
+            name: account
           data_tests:
             - not_null
+            - relationships :
+                arguments:
+                  to : ref('dim_accounts')
+                  field : account_key
+        - name : date_key
+          data_tests:
+            - not_null
+            - relationships :
+                arguments:
+                  to : ref('dim_date')
+                  field : date_key
+        - name : transaction_id
+          description: "unique identifier for each transaction"
+          entity:
+            type: primary
+            name: transaction
+          data_tests:
+            - not_null
+            - unique
         - name : transaction_status
+          dimension:
+            type: categorical
           data_tests:
            - accepted_values:
                 arguments:
                     values: ['SUCCESS', 'FAILED']
+        - name: transcation_date
+          granularity: day
+          dimension:
+            type: time
